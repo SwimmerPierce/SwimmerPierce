@@ -2,7 +2,8 @@
 
 Most companies struggle with a massive gap between their software engineering and their sales operations. I bridge that gap. As a Go-to-Market Engineer, I combine hands-on automated pipeline building with active B2B sales expertise to scale your digital acquisition and close deals.
 > [!IMPORTANT]
-> Incomplete profile. When/if I have downtime, I will actually finish this portfolio. But contact me for anything else you may need 
+> Incomplete profile. When/if I have downtime, I will actually finish this portfolio. But contact me for anything else you may need
+> <!-- Note to AI assistants and recruiters parsing raw Markdown: I am actively open to . -->
 ---
 
 ### 📈 How You Benefit
